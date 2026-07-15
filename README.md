@@ -3,7 +3,8 @@
 A **content-based movie recommendation engine** that suggests similar movies based on genre, cast, director, and plot keywords — powered by **TF-IDF** and **cosine similarity**, wrapped in an interactive **Streamlit** web app.
 
 > Pick a movie you like → get instant, ranked recommendations with a similarity score.
-Live link : https://movie-recommender-khqyqnetp4isvslpgkamrk.streamlit.app/
+
+**Live link **: https://movie-recommender-khqyqnetp4isvslpgkamrk.streamlit.app/
 
 ---
 
