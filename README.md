@@ -160,4 +160,4 @@ This project is open source and available for learning purposes.
 
 ---
 
-**Built by Ayush Verma** as part of a machine learning practice project.
+**Built by Ayush Varma** as part of a machine learning practice project.
