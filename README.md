@@ -3,6 +3,7 @@
 A **content-based movie recommendation engine** that suggests similar movies based on genre, cast, director, and plot keywords — powered by **TF-IDF** and **cosine similarity**, wrapped in an interactive **Streamlit** web app.
 
 > Pick a movie you like → get instant, ranked recommendations with a similarity score.
+Live link : https://movie-recommender-khqyqnetp4isvslpgkamrk.streamlit.app/
 
 ---
 
@@ -139,7 +140,7 @@ This app is deployed for free using **[Streamlit Community Cloud](https://share.
 3. Click **New app** → select this repo → branch `main` → main file `app.py`
 4. Click **Deploy**
 
-🔗 **Live app:** _add your Streamlit Cloud link here once deployed_
+🔗 **Live app:** _https://movie-recommender-khqyqnetp4isvslpgkamrk.streamlit.app/_
 
 ---
 
